@@ -1,0 +1,308 @@
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Из деревни — в IT: История Жакыба</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;700;800&amp;family=Be+Vietnam+Pro:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#323537",
+                        "surface-container-low": "#191c1e",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-background": "#e0e3e5",
+                        "secondary-fixed-dim": "#f7be1d",
+                        "on-surface": "#e0e3e5",
+                        "surface-container-high": "#272a2c",
+                        "outline-variant": "#45464d",
+                        "tertiary": "#ffb596",
+                        "on-primary-fixed": "#131b2e",
+                        "surface-container-lowest": "#0b0f10",
+                        "on-tertiary-fixed": "#360f00",
+                        "secondary": "#ffca45",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e0e3e5",
+                        "on-primary-container": "#798098",
+                        "surface-variant": "#323537",
+                        "on-secondary-fixed-variant": "#5a4300",
+                        "on-primary": "#283044",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "tertiary-container": "#2f0c00",
+                        "surface-tint": "#bec6e0",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#101415",
+                        "secondary-container": "#e4ae00",
+                        "background": "#101415",
+                        "surface-bright": "#363a3b",
+                        "tertiary-fixed": "#ffdbcd",
+                        "primary-container": "#0f172a",
+                        "inverse-primary": "#565e74",
+                        "on-tertiary-container": "#ce602b",
+                        "secondary-fixed": "#ffdf9a",
+                        "on-secondary-container": "#5b4400",
+                        "surface-container": "#1d2022",
+                        "inverse-on-surface": "#2d3133",
+                        "on-error": "#690005",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "on-tertiary": "#581e00",
+                        "on-secondary-fixed": "#251a00",
+                        "surface": "#101415",
+                        "on-secondary": "#3f2e00",
+                        "primary": "#bec6e0",
+                        "outline": "#909097",
+                        "on-surface-variant": "#c6c6cd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-gap": "32px",
+                        "container-padding-desktop": "64px",
+                        "container-padding-mobile": "24px",
+                        "base": "8px",
+                        "section-margin": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Sora"],
+                        "headline-xl": ["Sora"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-md": ["JetBrains Mono"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-lg": ["Sora"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: #ffca45;
+            z-index: 100;
+            transition: width 0.1s ease-out;
+            box-shadow: 0 0 10px rgba(255, 202, 69, 0.8);
+        }
+        .shyrdak-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(190, 198, 224, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .glass-card {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            background: rgba(29, 32, 34, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden shyrdak-pattern">
+<div class="progress-bar" id="progress" style="width: 0%"></div>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md flex justify-between items-center px-container-padding-mobile py-4 w-full border-b-2 border-secondary/20 shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-size: 24px;">menu_book</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-secondary">Jakyb's Journey</span>
+</div>
+<span class="material-symbols-outlined text-primary" style="font-size: 24px;">terminal</span>
+</header>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-end pb-16 px-container-padding-mobile overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent z-10"></div>
+<img alt="" class="w-full h-full object-cover scale-105 animate-[pulse_8s_infinite_alternate]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIaSx8fEfylLxz-bCXweuHqe0p2cAiiCCX2Nro-nFA54Vb_9hgJkfTXbDeLqCALA2GEHREJJoCF2qZHBFTHS1YhvHPRnkKR99oPbAQE71WkDq_Ufs578VUhoxaYn6rjL4aHZpmYPU3BglLzLVrv3lGDPmtbeGCLxu7W1EmP54uRcRdgQ-o85qBLJ0PwgnyvKUEWztP2vSmRostSvMXy7kDMuCViW5t3L35PXtss5t7AbEQYBbILl-6E5L0MirlxFcXPrbsG0TEVRMu" style="filter: brightness(0.7);"/>
+</div>
+<div class="relative z-20 w-full">
+<h1 class="font-headline-xl text-headline-xl mb-6 text-secondary">Из деревни — в IT</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md leading-relaxed">
+                    Жакыб родился в маленькой деревне среди величественных гор. Его детство — это пыль дорог и азарт Көк-Бөрү, вековая игра силы и мужества.
+                </p>
+<div class="mt-8 flex gap-4">
+<div class="h-1 w-12 bg-secondary rounded-full"></div>
+<div class="h-1 w-6 bg-secondary/30 rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Transition Section -->
+<section class="py-section-margin px-container-padding-mobile bg-gradient-to-b from-background to-surface-container-lowest">
+<div class="flex flex-col gap-stack-gap text-center">
+<span class="material-symbols-outlined text-tertiary mx-auto" style="font-size: 48px;">trending_up</span>
+<p class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface max-w-sm mx-auto">
+                    Но однажды он понял: пришло время менять свою жизнь.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                    Переезд в Бишкек — столицу возможностей.
+                </p>
+</div>
+</section>
+<!-- The Struggle Section -->
+<section class="py-section-margin px-container-padding-mobile relative">
+<div class="glass-card p-8 rounded-lg relative z-10 overflow-hidden">
+<div class="absolute -top-4 -right-4 opacity-10">
+<span class="material-symbols-outlined" style="font-size: 160px;">cloud_off</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile mb-4 text-primary">Испытание на прочность</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                    Сложные месяцы: нет работы, нет опыта, только мечта. Город казался чужим, а будущее — туманным. Но дух наездника Көк-Бөрү не позволял сдаться.
+                </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-high p-4 rounded-md border-l-4 border-error">
+<p class="text-[12px] font-label-md text-error uppercase">Препятствие</p>
+<p class="font-body-md text-on-surface">Безработица</p>
+</div>
+<div class="bg-surface-container-high p-4 rounded-md border-l-4 border-secondary">
+<p class="text-[12px] font-label-md text-secondary uppercase">Ресурс</p>
+<p class="font-body-md text-on-surface">Воля</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Discovery Section (Neon Tech) -->
+<section class="py-section-margin px-container-padding-mobile">
+<div class="flex flex-col gap-8">
+<div class="bg-surface-container-lowest border border-primary/20 p-6 rounded-lg font-label-md text-primary-fixed-dim shadow-[0_0_30px_rgba(190,198,224,0.1)]">
+<div class="flex items-center gap-2 mb-4 border-b border-outline-variant pb-2">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full bg-error/40"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/40"></div>
+<div class="w-3 h-3 rounded-full bg-primary/40"></div>
+</div>
+<span class="text-[12px] opacity-50 ml-auto">learning_process.sh</span>
+</div>
+<div class="space-y-2">
+<p class="text-secondary">&gt; locate "coding_dream"</p>
+<p class="text-on-surface-variant">Searching resources...</p>
+<p class="text-primary">&gt; sudo apt-get install determination</p>
+<p class="text-tertiary">Progress: [||||||||||||||||||||] 100%</p>
+</div>
+</div>
+<div class="text-right">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile mb-4 text-secondary">Открытие мира</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        И именно тогда он открыл для себя мир программирования. 5 лет обучения без остановки, по 12 часов в день, строчка за строчкой.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Professional Life Section -->
+<section class="relative py-section-margin px-container-padding-mobile min-h-[600px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3BMXvGa6eiuu1G4o9ACCnLFpr5KMGc-DLMox0jrAWD-O5pEZh6ivhauNLZoZcX_9dtTJqTI3d4XKKQ9EGwS2GZ0DL9AXPFdEsfAQ-iwOAKqHHsBYtrccWilDGjVsTJEi6wIeqBxWRXvvbZ8kkCG508Dgq3zSfiUpvx8u4TZL1OwAdkkizM9F03BHpU6vhPmpUS5IE9e0JtyOTcIb2byuZOiN9KxQyX-C42MMvz0dBxtOYXVCNyRXpgL-7Zdc0kMI1INFscBtUADbS" style="filter: brightness(0.4);"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[80%]">
+<span class="material-symbols-outlined text-secondary mb-4" style="font-size: 32px;">verified</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile mb-4 text-on-surface">Путь Мастера</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Он стал профессионалом. Стал преподавать, делясь знаниями с такими же мечтателями. Ушёл из найма и открыл свой бизнес, создавая цифровое будущее своей страны.
+                </p>
+</div>
+</section>
+<!-- Status Cards (Horizontal Scroll) -->
+<section class="py-12 bg-surface-container-lowest">
+<div class="flex overflow-x-auto gap-4 px-container-padding-mobile no-scrollbar pb-4">
+<div class="flex-shrink-0 bg-surface-container-high px-6 py-4 rounded-full border border-outline-variant flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">terminal</span>
+<span class="font-label-md text-on-surface whitespace-nowrap text-label-md">Frontend-разработчик</span>
+</div>
+<div class="flex-shrink-0 bg-secondary px-6 py-4 rounded-full flex items-center gap-3 shadow-lg shadow-secondary/20">
+<span class="material-symbols-outlined text-on-secondary">rocket_launch</span>
+<span class="font-label-md text-on-secondary whitespace-nowrap text-label-md">Предприниматель</span>
+</div>
+<div class="flex-shrink-0 bg-surface-container-high px-6 py-4 rounded-full border border-outline-variant flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">local_fire_department</span>
+<span class="font-label-md text-on-surface whitespace-nowrap text-label-md">Пример возможного</span>
+</div>
+</div>
+</section>
+<!-- Conclusion -->
+<section class="py-section-margin px-container-padding-mobile relative min-h-[400px] flex items-center justify-center text-center overflow-hidden">
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[200%] aspect-square bg-surface-container-highest rounded-full blur-[100px] opacity-20 -z-10"></div>
+<div class="relative z-10 flex flex-col gap-8">
+<span class="material-symbols-outlined text-secondary opacity-30" style="font-size: 64px;">format_quote</span>
+<blockquote class="font-headline-lg text-headline-lg text-on-surface leading-tight px-4">
+                    "Большие истории начинаются в маленьких деревнях."
+                </blockquote>
+<div class="h-1 w-24 bg-gradient-to-r from-transparent via-secondary to-transparent mx-auto"></div>
+<button class="mx-auto px-8 py-4 bg-gradient-to-r from-secondary to-tertiary text-on-secondary font-bold rounded-full shadow-lg active:scale-95 transition-transform">
+                    Узнать больше о проектах
+                </button>
+</div>
+<!-- Mountain Silhouette Decoration -->
+<div class="absolute bottom-0 left-0 w-full h-24 bg-surface-container-lowest" style="clip-path: polygon(0 100%, 15% 40%, 30% 70%, 50% 20%, 70% 65%, 85% 35%, 100% 100%); opacity: 0.1;"></div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full py-section-margin px-container-padding-mobile bg-surface-container-lowest flex flex-col gap-stack-gap items-center text-center w-full">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-secondary font-bold">Jakyb's Journey</div>
+<nav class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#">The Village</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#">The Learning</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#">The Future</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-tertiary transition-colors" href="#">Contact</a>
+</nav>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60 max-w-xs">
+            © 2024 Jakyb's Digital Folklore. Built with Heritage &amp; Code.
+        </p>
+</footer>
+<script>
+        // Simple scroll progress indicator
+        window.onscroll = function() {
+            var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            var scrolled = (winScroll / height) * 100;
+            document.getElementById("progress").style.width = scrolled + "%";
+        };
+
+        // Scroll reveal animation basic logic
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
